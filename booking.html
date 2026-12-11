@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Keep noindex until the owner approves launch. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Book an appointment | Shimi's Day Spa &amp; Salon</title>
+<meta name="description" content="Design concept for review. Not the official website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,350;0,9..144,400;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="demo-banner" role="note"><b>Demo only</b> Design concept for review. Not the official website of Shimi's Day Spa &amp; Salon.</div>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Shimi's Day Spa and Salon home"><span class="word">Shimi's <i>Day Spa</i></span><small>&amp; Salon · Plantation</small></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html#services">Services</a>
+      <a href="pricing.html">Prices</a>
+      <a href="index.html#team">Our team</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="index.html#visit">Visit</a>
+      <a class="btn" href="booking.html" aria-current="page">Book now</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero compact">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Home</a> / Appointments</p>
+      <p class="eyebrow">Appointments</p>
+      <h1>Book your <em>appointment.</em></h1>
+      <p class="sub">Choose a service, your specialist and a time that suits you. We recommend booking ahead, but feel free to call or walk in on short notice.</p>
+    </div>
+  </section>
+
+  <section class="wiz-section" id="book">
+    <div class="wrap">
+      <!-- Booking wizard: same steps as the salon's current appointments page, in this site's design.
+           Demo only: nothing is sent or stored, no payments. The last step hands off to their live calendar. -->
+      <div class="wizard">
+        <aside class="wiz-side" aria-live="polite">
+          <div class="wiz-icon" id="w-icon" aria-hidden="true"></div>
+          <h2 id="w-title">Select service</h2>
+          <p id="w-desc">Please select a service for which you want to schedule an appointment.</p>
+          <div class="wiz-help"><b>Questions?</b><span>Call <a data-link="tel" data-fill="phone"></a> for help</span></div>
+        </aside>
+
+        <div class="wiz-main">
+          <div class="wiz-head">
+            <h3 id="w-head">Service selection</h3>
+            <ol class="wiz-progress" aria-label="Booking steps"></ol>
+          </div>
+          <div class="wiz-body" id="w-body" tabindex="-1"></div>
+          <div class="wiz-nav">
+            <button class="btn ghost" type="button" id="w-back">&larr; Back</button>
+            <button class="btn" type="button" id="w-next">Next &rarr;</button>
+          </div>
+        </div>
+
+        <aside class="wiz-summary" aria-label="Your booking summary">
+          <h3>Summary</h3>
+          <div id="w-sum"><p class="sum-empty">Nothing selected yet. Choose a service to get started.</p></div>
+        </aside>
+      </div>
+
+      <div class="wiz-extra">
+        <div class="good">
+          <h3>Good to know</h3>
+          <dl>
+            <div><dt>Hours</dt><dd data-hours></dd></div>
+            <div><dt>Deposit</dt><dd>$25 for all services over two hours, taken in person or over the phone.</dd></div>
+            <div><dt>Payment</dt><dd>All major credit cards, cash, Apple Pay and gift certificates.</dd></div>
+            <div><dt>Our guarantee</dt><dd>We 100% guarantee our work. Re-dos within 7 days.</dd></div>
+          </dl>
+        </div>
+        <div class="good">
+          <h3>Lash extensions</h3>
+          <p class="good-p">Elevate your eyes with our expert lash extensions. Gihanny Colon, our lash artist, books her appointments on her own page.</p>
+          <a class="btn ghost" href="https://unlimited-beauty.square.site/" target="_blank" rel="noopener">Book lash extensions &rarr;</a>
+          <h3 style="margin-top:26px">Gift certificates</h3>
+          <p class="good-p">Available in person at the salon.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="inner">
+        <div><h2>Prefer to talk it through?</h2><p>Call us and we'll find the right service and stylist for you.</p></div>
+        <a class="btn light" data-link="tel">Call <span data-fill="phone"></span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><span class="word">Shimi's <i>Day Spa</i></span><p>Hair, nails, facials and waxing in Plantation, FL.</p></div>
+      <div><h4>Visit</h4><p><span data-fill="address"></span><br><span data-fill="city"></span></p><p><a data-link="tel" data-fill="phone"></a></p></div>
+      <div><h4>Explore</h4><div class="foot-links"><a href="index.html">Home</a><a href="gallery.html">Gallery</a><a href="pricing.html">Prices</a><a href="privacy.html">Privacy</a></div><div class="foot-links" data-socials></div></div>
+    </div>
+    <div class="foot-row">
+      <span>&copy; <span data-year></span> Shimi's Day Spa &amp; Salon</span>
+      <p class="demo-note">Design concept for review. Not the official website.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a class="btn ghost" data-link="tel">Call</a>
+  <a class="btn" href="#book">Start booking</a>
+</div>
+
+<script src="prices.js"></script>
+<script>
+/* ---------- Data ---------- */
+const LIVE = 'https://www.shimisdayspa.com/appointments-catalog/'; // their live LatePoint calendar
+const byId = id => PRICES.find(c => c.id === id);
+const g = (id, i) => byId(id).groups[i].items;
+const STYLISTS = ['Erez Yacob','Isabel Rodriguez','Michael Deering','Randee Marchetti','Sandra Wheelock','Teresa Cordoba','Tisa Bogle','Victoria Tomlinson','Violette','Yolanda Marlow'];
+const NAILS = ['Be Nguyen','Leney','Ti Nguyen'];
+/* Categories in the same order and names as their appointments page, plus waxing (call/request only). */
+const CATS = [
+  {key:'cuts',    hash:'hair',    name:'Cuts & Styling',      items:g('hair',0), team:STYLISTS, role:'Hair stylist'},
+  {key:'color',   name:'Color Services',      items:g('hair',1), team:STYLISTS, role:'Hair stylist'},
+  {key:'treat',   name:'Hair Treatments',     items:g('hair',2), team:STYLISTS, role:'Hair stylist'},
+  {key:'mani',    hash:'nails',   name:'Manicure & Pedicure', items:g('nails',0), team:NAILS, role:'Nail technician'},
+  {key:'nails',   name:'Nails Services',      items:g('nails',1).concat(g('nails',2)), team:NAILS, role:'Nail technician'},
+  {key:'facials', hash:'facials', name:'Facials Services',    items:g('facials',0).concat(g('facials',1)), team:['Martina Vega'], role:'Facialist'},
+  {key:'makeup',  hash:'makeup',  name:'Makeup',              items:g('makeup',0), team:[], role:''},
+  {key:'wax',     hash:'wax',     name:'Waxing',              items:g('wax',0).concat(g('wax',1)), team:[], role:'', note:'Call for prices'},
+];
+const ICONS = {
+  service:'<svg viewBox="0 0 48 48"><path d="M10 14h28M10 24h28M10 34h18"/><circle cx="36" cy="34" r="4"/></svg>',
+  agent:'<svg viewBox="0 0 48 48"><circle cx="24" cy="17" r="7"/><path d="M10 40c2-8 8-12 14-12s12 4 14 12"/></svg>',
+  time:'<svg viewBox="0 0 48 48"><rect x="8" y="11" width="32" height="29" rx="4"/><path d="M8 19h32M16 7v8M32 7v8M18 28h4M26 28h4M18 34h4"/></svg>',
+  info:'<svg viewBox="0 0 48 48"><rect x="8" y="10" width="32" height="28" rx="4"/><circle cx="19" cy="22" r="4"/><path d="M13 32c1-3 3-5 6-5s5 2 6 5M29 20h6M29 26h6"/></svg>',
+  verify:'<svg viewBox="0 0 48 48"><rect x="11" y="8" width="26" height="32" rx="4"/><path d="M17 24l5 5 9-10"/></svg>',
+  done:'<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><path d="M16 24l6 6 11-12"/></svg>',
+};
+const STEPS = [
+  {id:'service', label:'Service',     head:'Service selection',  title:'Select service',      desc:'Please select a service for which you want to schedule an appointment.'},
+  {id:'agent',   label:'Specialist',  head:'Specialist selection', title:'Select specialist', desc:'You can pick a specific specialist to perform your service, or select any to be assigned one automatically.'},
+  {id:'time',    label:'Date & time', head:'Date & time selection', title:'Select date & time', desc:'Pick a day and your preferred time. We\'ll confirm the exact time with you.'},
+  {id:'info',    label:'Your details', head:'Customer information', title:'Enter information', desc:'Please provide your contact details so we can send you a confirmation.'},
+  {id:'verify',  label:'Review',      head:'Verify booking details', title:'Verify details',  desc:'Double check your appointment details and send your request if everything is correct.'},
+  {id:'done',    label:'Done',        head:'Appointment request', title:'Almost done',        desc:'Thank you for choosing Shimi\'s Day Spa & Salon.'},
+];
+
+/* ---------- State ---------- */
+const S = {step:0, cat:null, svc:null, agent:null, date:null, time:null, info:{name:'', phone:'', email:'', notes:''}};
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const money = it => it[1] == null ? 'Call for price' : `${it[2] ? 'from ' : ''}$${it[1]}`;
+const $ = id => document.getElementById(id);
+const fmtDate = d => d.toLocaleDateString('en-US', {weekday:'long', month:'long', day:'numeric'});
+
+/* Open days come from SITE.hours (Tue-Fri 10am-7pm, Sat 9am-7pm). Times are preferences, not live availability. */
+function openDays() {
+  const out = [], d = new Date(); d.setHours(0,0,0,0);
+  while (out.length < 12) { d.setDate(d.getDate() + 1); if (d.getDay() >= 2 && d.getDay() <= 6) out.push(new Date(d)); }
+  return out;
+}
+function timesFor(date) {
+  const first = date.getDay() === 6 ? 9 : 10, list = [];
+  for (let h = first; h <= 17; h++) list.push(`${h % 12 || 12}:00 ${h < 12 ? 'am' : 'pm'}`);
+  return list;
+}
+
+/* ---------- Render ---------- */
+const body = $('w-body');
+function render(focus) {
+  const st = STEPS[S.step];
+  $('w-icon').innerHTML = ICONS[st.id];
+  $('w-title').textContent = st.title;
+  $('w-desc').textContent = st.desc;
+  $('w-head').textContent = st.head;
+  document.querySelector('.wiz-progress').innerHTML = STEPS.slice(0, 5).map((s, i) =>
+    `<li class="${i < S.step ? 'done' : i === S.step ? 'now' : ''}" ${i === S.step ? 'aria-current="step"' : ''}><span>${s.label}</span></li>`).join('');
+  body.innerHTML = VIEWS[st.id]();
+  wire[st.id] && wire[st.id]();
+  $('w-back').hidden = S.step === 0 || st.id === 'done';
+  $('w-next').hidden = st.id === 'service' || st.id === 'agent' || st.id === 'done';
+  $('w-next').textContent = st.id === 'verify' ? 'Send request' : 'Next →';
+  $('w-next').disabled = st.id === 'time' && !(S.date && S.time);
+  renderSummary();
+  if (focus) body.focus({preventScroll:true});
+}
+
+const VIEWS = {
+  service: () => `<div class="cat-list">${CATS.map(c => `
+    <div class="wcat${S.cat === c.key ? ' open' : ''}" data-cat="${c.key}">
+      <button type="button" class="wcat-btn" aria-expanded="${S.cat === c.key}"><span class="wcat-name">${esc(c.name)}</span><span class="wcat-meta">${c.items.length} services${c.note ? ' · ' + c.note : ''}</span><span class="chev" aria-hidden="true"></span></button>
+      <ul class="svc-list">${c.items.map((it, i) => `
+        <li><button type="button" class="svc${S.svc && S.cat === c.key && S.svc[0] === it[0] ? ' sel' : ''}" data-i="${i}">
+          <span class="svc-text"><b>${esc(it[0])}</b>${it[3] ? `<small>${esc(it[3])}</small>` : ''}</span>
+          <span class="svc-price">${it[1] == null ? '<em>Call</em>' : `${it[2] ? '<small>from</small>' : ''}$${it[1]}`}</span>
+        </button></li>`).join('')}</ul>
+    </div>`).join('')}</div>
+    <p class="live-link">Prefer the salon's current booking calendar? <a href="${LIVE}" target="_blank" rel="noopener">Book on shimisdayspa.com &rarr;</a></p>`,
+  agent: () => {
+    const c = CATS.find(c => c.key === S.cat);
+    const opts = [['Any available', 'We\'ll match you with the next available specialist']].concat(c.team.map(n => [n, c.role]));
+    return `<div class="agent-grid">${opts.map(([n, r]) => `
+      <button type="button" class="agent${S.agent === n ? ' sel' : ''}" data-agent="${esc(n)}">
+        <span class="av" aria-hidden="true">${n === 'Any available' ? '★' : n.split(' ').map(w => w[0]).join('').slice(0,2)}</span>
+        <span><b>${esc(n)}</b><small>${esc(r)}</small></span>
+      </button>`).join('')}</div>`;
+  },
+  time: () => {
+    const days = openDays();
+    const sel = S.date ? days.find(d => +d === +S.date) || S.date : null;
+    return `<p class="step-label">Day</p>
+      <div class="day-strip">${days.map(d => `<button type="button" class="day${sel && +d === +sel ? ' sel' : ''}" data-day="${+d}"><small>${d.toLocaleDateString('en-US',{weekday:'short'})}</small><b>${d.getDate()}</b><small>${d.toLocaleDateString('en-US',{month:'short'})}</small></button>`).join('')}</div>
+      <p class="step-label">Preferred time</p>
+      ${sel ? `<div class="slot-grid">${timesFor(sel).map(t => `<button type="button" class="slot${S.time === t ? ' sel' : ''}" data-time="${t}">${t}</button>`).join('')}</div>` : '<p class="hint">Choose a day to see times.</p>'}
+      <p class="hint">Open Tuesday to Friday 10am to 7pm, Saturday 9am to 7pm. Your time is a request; we'll call to confirm.</p>`;
+  },
+  info: () => `<form id="w-form" class="info-form" novalidate>
+      <div class="row2">
+        <label>Your name<input name="name" autocomplete="name" required value="${esc(S.info.name)}"></label>
+        <label>Phone<input type="tel" name="phone" autocomplete="tel" required value="${esc(S.info.phone)}"></label>
+      </div>
+      <label>Email <span class="opt">(optional)</span><input type="email" name="email" autocomplete="email" value="${esc(S.info.email)}"></label>
+      <label>Anything we should know? <span class="opt">(optional)</span><textarea name="notes">${esc(S.info.notes)}</textarea></label>
+      <div class="status" role="status" hidden></div>
+    </form>`,
+  verify: () => {
+    const c = CATS.find(c => c.key === S.cat);
+    return `<dl class="review">
+      <div><dt>Service</dt><dd>${esc(S.svc[0])}<small>${esc(c.name)} · ${money(S.svc)}</small></dd></div>
+      <div><dt>Specialist</dt><dd>${esc(S.agent)}</dd></div>
+      <div><dt>Date &amp; time</dt><dd>${fmtDate(S.date)}<small>${S.time} (preferred)</small></dd></div>
+      <div><dt>Your details</dt><dd>${esc(S.info.name)}<small>${esc(S.info.phone)}${S.info.email ? ' · ' + esc(S.info.email) : ''}</small></dd></div>
+    </dl>
+    <p class="hint">No payment is taken online. A $25 deposit applies to services over two hours, taken in person or over the phone. Prices marked "from" are starting rates.</p>`;
+  },
+  done: () => `<div class="done-box">
+      <h4>Demo only: your request was not sent.</h4>
+      <p>This design concept isn't connected to the salon's calendar, so nothing was booked. To book this appointment today, use the salon's current booking calendar or give us a call.</p>
+      <div class="actions"><a class="btn" href="${LIVE}" target="_blank" rel="noopener">Book on the live calendar &rarr;</a><a class="btn ghost" href="tel:+19547492829">Call (954) 749-2829</a></div>
+      <button type="button" class="restart" id="w-restart">Start a new booking</button>
+    </div>`,
+};
+
+const wire = {
+  service: () => {
+    body.querySelectorAll('.wcat').forEach(el => {
+      const key = el.dataset.cat, c = CATS.find(c => c.key === key);
+      el.querySelector('.wcat-btn').onclick = () => {
+        const open = !el.classList.contains('open');
+        body.querySelectorAll('.wcat').forEach(o => { o.classList.remove('open'); o.querySelector('.wcat-btn').setAttribute('aria-expanded', false); });
+        el.classList.toggle('open', open); el.querySelector('.wcat-btn').setAttribute('aria-expanded', open);
+      };
+      el.querySelectorAll('.svc').forEach(b => b.onclick = () => {
+        if (S.cat !== key) { S.agent = null; }
+        S.cat = key; S.svc = c.items[+b.dataset.i];
+        if (!c.team.length) S.agent = 'Any available';
+        go(c.team.length ? 1 : 2);
+      });
+    });
+  },
+  agent: () => body.querySelectorAll('.agent').forEach(b => b.onclick = () => { S.agent = b.dataset.agent; go(2); }),
+  time: () => {
+    body.querySelectorAll('.day').forEach(b => b.onclick = () => { S.date = new Date(+b.dataset.day); S.time = null; render(); });
+    body.querySelectorAll('.slot').forEach(b => b.onclick = () => { S.time = b.dataset.time; render(); });
+  },
+  info: () => { $('w-form').onsubmit = e => { e.preventDefault(); next(); }; },
+  done: () => { $('w-restart').onclick = () => { Object.assign(S, {step:0, cat:null, svc:null, agent:null, date:null, time:null}); render(true); }; },
+};
+
+function renderSummary() {
+  if (!S.svc) { $('w-sum').innerHTML = '<p class="sum-empty">Nothing selected yet. Choose a service to get started.</p>'; return; }
+  const c = CATS.find(c => c.key === S.cat);
+  $('w-sum').innerHTML = `<div class="sum-svc"><b>${esc(S.svc[0])}</b><span>${money(S.svc)}</span></div>
+    <dl class="sum-list">
+      <div><dt>Category</dt><dd>${esc(c.name)}</dd></div>
+      <div><dt>Specialist</dt><dd>${S.agent ? esc(S.agent) : '—'}</dd></div>
+      <div><dt>Date</dt><dd>${S.date ? fmtDate(S.date) : '—'}</dd></div>
+      <div><dt>Time</dt><dd>${S.time || '—'}</dd></div>
+    </dl>`;
+}
+
+function go(n) { S.step = n; render(true); if (matchMedia('(max-width:980px)').matches) document.querySelector('.wiz-main').scrollIntoView({block:'start'}); }
+function next() {
+  const id = STEPS[S.step].id;
+  if (id === 'info') {
+    const f = $('w-form'), st = f.querySelector('.status');
+    if (!f.checkValidity()) { st.hidden = false; st.textContent = 'Please add your name and phone number.'; f.querySelector(':invalid').focus(); return; }
+    S.info = Object.fromEntries(new FormData(f));
+  }
+  go(S.step + 1);
+}
+$('w-next').onclick = next;
+$('w-back').onclick = () => {
+  const id = STEPS[S.step].id;
+  if (id === 'info') S.info = Object.fromEntries(new FormData($('w-form')));
+  const c = CATS.find(c => c.key === S.cat);
+  go(id === 'time' && c && !c.team.length ? 0 : S.step - 1);
+};
+
+/* Open a category from links like booking.html#hair */
+const h = location.hash.slice(1), fromHash = CATS.find(c => c.hash === h || c.key === h);
+if (fromHash) S.cat = fromHash.key;
+render();
+if (fromHash) document.getElementById('book').scrollIntoView();
+</script>
+<script src="site.js"></script>
+</body>
+</html>

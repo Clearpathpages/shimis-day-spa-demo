@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Keep noindex until the owner approves launch. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Gallery | Shimi's Day Spa &amp; Salon</title>
+<meta name="description" content="Design concept for review. Not the official website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,350;0,9..144,400;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="demo-banner" role="note"><b>Demo only</b> Design concept for review. Not the official website of Shimi's Day Spa &amp; Salon.</div>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Shimi's Day Spa and Salon home"><span class="word">Shimi's <i>Day Spa</i></span><small>&amp; Salon · Plantation</small></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html#services">Services</a>
+      <a href="pricing.html">Prices</a>
+      <a href="index.html#team">Our team</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+      <a href="index.html#visit">Visit</a>
+      <a class="btn" href="booking.html">Book now</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Home</a> / Gallery</p>
+      <p class="eyebrow">Gallery</p>
+      <h1>A look at <em>our work.</em></h1>
+      <p class="sub">Hair, nails, facials and lashes at Shimi's on West Sunrise Boulevard.</p>
+      <p class="notice">Sample layout: photos marked "Placeholder" are stock images standing in for the salon's own photos of its work.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="filters" role="group" aria-label="Filter photos">
+        <button type="button" aria-pressed="true" data-filter="all">All</button>
+        <button type="button" aria-pressed="false" data-filter="hair">Hair</button>
+        <button type="button" aria-pressed="false" data-filter="nails">Nails</button>
+        <button type="button" aria-pressed="false" data-filter="skin">Facials &amp; lashes</button>
+        <button type="button" aria-pressed="false" data-filter="salon">The salon</button>
+      </div>
+      <div class="ph-grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="inner">
+        <div><h2>Love what you see?</h2><p>Book your visit, or call us to ask about a look.</p></div>
+        <a class="btn light" href="booking.html">Book an appointment</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><span class="word">Shimi's <i>Day Spa</i></span><p>Hair, nails, facials and waxing in Plantation, FL.</p></div>
+      <div><h4>Visit</h4><p><span data-fill="address"></span><br><span data-fill="city"></span></p><p><a data-link="tel" data-fill="phone"></a></p></div>
+      <div><h4>Explore</h4><div class="foot-links"><a href="index.html">Home</a><a href="booking.html">Book</a><a href="pricing.html">Prices</a><a href="privacy.html">Privacy</a></div><div class="foot-links" data-socials></div></div>
+    </div>
+    <div class="foot-row">
+      <span>&copy; <span data-year></span> Shimi's Day Spa &amp; Salon</span>
+      <p class="demo-note">Design concept for review. Not the official website.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a class="btn ghost" data-link="tel">Call</a>
+  <a class="btn" href="booking.html">Book now</a>
+</div>
+
+<script>
+/* Gallery tiles. Stock photos (Unsplash, free license) are PLACEHOLDERS: they don't show the salon's work.
+   Replace each with the salon's own photo and remove `stock` once the owner supplies them. */
+const U = id => `https://images.unsplash.com/photo-${id}?w=700&q=75&auto=format&fit=crop`;
+const TILES = [
+  // [category, caption, image, alt text, stock?]
+  ['hair',  'Color & highlights', U('1785456411888-c2e842552820'), 'A hand running through long, wavy ombre hair', true],
+  ['nails', 'Gel manicure',       U('1610992015762-45dca7fa3a85'), 'A hand with light pink manicured nails', true],
+  ['skin',  'Facial glow',        U('1570172619644-dfd03ed5d881'), 'A client relaxing during a facial treatment', true],
+  ['salon', 'Our styling floor',  'img/salon-floor.webp',          'The long, bright salon floor at Shimi\'s with styling chairs along both walls', false],
+  ['hair',  'Blowout',            U('1580618672591-eb180b1a973f'), 'A stylist blow-drying a client\'s hair', true],
+  ['nails', 'Spa pedicure',       U('1664643411326-6c589531be3c'), 'A pair of feet with freshly painted toenails', true],
+  ['skin',  'Lash extensions',    U('1639629509821-c54cdd984227'), 'Close-up of long, curled lashes and a shaped brow', true],
+  ['hair',  'Haircut',            U('1779350676620-fde279b1d023'), 'A sleek brown bob haircut seen from behind', true],
+  ['nails', 'Pink & white',       U('1762373349045-c2decd4ec3f3'), 'A hand with a French manicure holding a small flower', true],
+];
+const LABEL = {hair:'Hair', nails:'Nails', skin:'Facials & lashes', salon:'The salon'};
+const grid = document.getElementById('grid');
+const amp = s => s.replace(/&/g, '&amp;');
+grid.innerHTML = TILES.map(([cat, cap, src, alt, stock]) => `<figure class="ph" data-cat="${cat}">
+  <div class="shot-wrap">${stock ? '<span class="ph-badge">Placeholder</span>' : ''}<img loading="lazy" src="${src}" alt="${alt.replace(/"/g,'&quot;')}${stock ? ' (stock placeholder photo)' : ''}"></div>
+  <figcaption>${amp(cap)}<small>${amp(LABEL[cat])}${stock ? ' · Stock placeholder' : ' · Our salon'}</small></figcaption></figure>`).join('');
+const btns = document.querySelectorAll('[data-filter]');
+btns.forEach(b => b.onclick = () => {
+  btns.forEach(x => x.setAttribute('aria-pressed', x === b));
+  grid.querySelectorAll('.ph').forEach(f => { f.hidden = b.dataset.filter !== 'all' && f.dataset.cat !== b.dataset.filter; });
+});
+</script>
+<script src="site.js"></script>
+</body>
+</html>
